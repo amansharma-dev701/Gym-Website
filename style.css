@@ -1,0 +1,165 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+}
+
+/* ****************navbar design****** */
+
+.navh1{
+    float: left;
+    padding-top: 30px;
+    padding-left: 30px;
+}
+
+.navul{
+    float: right;
+    padding-top: 40px;
+    padding-right: 40px;
+   
+}
+
+.navbar{
+    background-color: black;
+    color: white;
+    height: 100px;
+}
+.navbar::after{
+    content: "";
+    display: block;
+    clear: both;
+}
+
+.li{
+    display: inline;
+    margin-left: 20px;
+}
+.li:hover{
+    color: orangered;
+}
+
+/* **************** */
+
+.img{
+    height: 500px;
+    background-image: url(gym1.jpg);
+    background-size: cover;
+    background-position: center;
+    
+    
+    
+}
+
+.img{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: rgb(239, 169, 38)
+}
+
+.img-p{
+    margin-top: 15px;
+    color: rgb(239, 169, 38)
+
+}
+.btn{
+    background-color: orangered;
+    margin-top: 12px;
+    color: white;
+    height: 30px;
+    width: 80px;
+    border-radius: 4px;
+    margin-top: 24px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+.btn:hover{
+    background-color: rgb(110, 33, 5);
+}
+
+.img-h2{
+    font-weight: 900;
+    text-shadow: 2px 2px 4px rgb(33,30,30);
+}
+
+/* ********************* */
+
+.blank-h2{
+    /* background-color: black; */
+}
+.blank{
+    display: flex;
+    justify-content: center;
+    margin-top: 60px;
+    
+}
+
+/* ************************* */
+
+.parent{
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+}
+
+.child{
+    height: 140px;
+    width: 220px;
+    background-color: rgb(230, 221, 221);
+    margin-left: 20px;
+    text-align: center;
+    padding-top: 30px;
+    border-radius: 20px; 
+}
+
+.child-h2{
+    padding: 10px;
+}
+
+/* ********************** */
+
+.org{
+    margin-top: 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 280px;
+    background-color: orangered;
+    justify-content: center;
+    color: white;
+}
+
+.org-p{
+    padding-top: 10px;
+    padding-bottom: 15px;
+}
+
+.org-h3{
+    cursor: pointer;
+}
+
+.org-h3:hover{
+      border: 5px solid rgb(239, 91, 27);
+      background-color: rgb(168, 61, 15);
+      border-radius: 5px;
+}
+
+/* ***************** */
+
+.footer{
+    background-color: black;
+    text-align: center;
+    height: 60px;
+    color: white;
+    padding-top: 20px;
+}

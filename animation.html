@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=
+    , initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    #box{
+        height: 400px;
+        width: 400px;
+        background-color: #2f2f2f;
+        padding: 8px;
+        position: relative;
+        margin-left: 500px;
+        margin-top: 200px;
+    }
+    #in{
+        height: 100%;
+        width: 100%;
+        background-color:whitesmoke;
+        position: relative;
+        z-index: 99;
+    }
+
+
+
+    #box::after{
+        overflow: hidden;
+        content: "";
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%,-50%) rotate(45deg);
+        height: 600px;
+        width: 200px;
+        background-color:white;
+        animation: move 2s infinite;
+    }
+    @keyframes move {
+        100%{
+            transform: translate(-50%,-50%) rotate(225deg);
+        }
+        
+    }
+
+     */
+</style>
+
+
+
+
+<body>
+
+
+
+    <div id="box">
+        <div id="in"></div>
+    </div>
+    
+</body>
+</html>
